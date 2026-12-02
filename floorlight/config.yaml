@@ -1,5 +1,5 @@
 name: floorlight (Beta)
-version: "1.1.0-rc.1"
+version: "1.1.0-rc.2"
 slug: floorlight_beta
 description: Beta / release-candidate builds of floorlight, a native 3D dashboard of your home.
 url: https://github.com/TexhFexLabs/floorlight
